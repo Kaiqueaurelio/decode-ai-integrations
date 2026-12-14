@@ -1,14 +1,15 @@
-# Craft AI integrations
+# Decode AI Integrations
 
-<a href="https://sonarcloud.io/project/overview?id=storytold_craft-ai-integrations"><img alt="Scanned by SonarCloud" src="https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white"></a>
+Mantido pela Decode Analytics.
 
-One AI connection for every Craft app. A person sets up a tool and its model once, in the launcher or
+
+One AI connection for every Decode app. A person sets up a tool and its model once, in the launcher or
 natively in any app, and every app that has that tool uses it with no further setup. The shared crates
 own connections, models, the tool to model binding, the model picker, consent and jobs. Each app keeps
 its own interface for each tool. Where the suggested models or providers do not suit someone, they can
 add their own connection, model or tool route and plug it in.
 
-This workspace is the runtime half of the Craft AI layer: provider adapters, secret stores, the app-facing
+This workspace is the runtime half of the Decode AI layer: provider adapters, secret stores, the app-facing
 client, local runtime setup and reusable egui widgets. The pure contract they all speak
 (`craft-ai-core`: connections, capabilities, requests, jobs, consent, the shared store format) has
 landed in `storytold/craft-libs`. This workspace still uses a local copy with newer consent-term and
